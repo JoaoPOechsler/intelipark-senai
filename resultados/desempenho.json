@@ -1,0 +1,23 @@
+[
+  {
+    "trecho": "tarde",
+    "frames_processados": 1498,
+    "segundos_processamento": 75.2,
+    "fps_processamento": 19.91,
+    "ids_unicos": 94
+  },
+  {
+    "trecho": "anoitecer",
+    "frames_processados": 1498,
+    "segundos_processamento": 77.0,
+    "fps_processamento": 19.46,
+    "ids_unicos": 123
+  },
+  {
+    "trecho": "noite",
+    "frames_processados": 1479,
+    "segundos_processamento": 101.4,
+    "fps_processamento": 14.59,
+    "ids_unicos": 143
+  }
+]

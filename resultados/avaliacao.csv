@@ -1,0 +1,7 @@
+imagem,condicao,setor,manual,modelo,erro,erro_abs
+tarde_50.jpg,tarde,Direita,6,6,0,0
+tarde_50.jpg,tarde,Esquerda,3,3,0,0
+anoitecer_50.jpg,anoitecer,Direita,9,10,1,1
+anoitecer_50.jpg,anoitecer,Esquerda,5,5,0,0
+noite_50.jpg,noite,Direita,9,8,-1,1
+noite_50.jpg,noite,Esquerda,10,6,-4,4

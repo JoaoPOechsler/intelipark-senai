@@ -1,0 +1,7 @@
+trecho,relogio,condicao,setor,capacidade,estacionados,vagas_livres,ocupacao_pct,min_bruto,max_bruto,desvio_bruto,media_em_movimento
+tarde,18:00-18:02,Fim de tarde - luz natural,Direita,9,6,3,66.7,4,7,0.53,0.08
+tarde,18:00-18:02,Fim de tarde - luz natural,Esquerda,9,3,6,33.3,2,4,0.34,0.05
+anoitecer,18:10-18:12,Anoitecer - luz natural fraca,Direita,9,9,0,100.0,6,10,0.69,0.13
+anoitecer,18:10-18:12,Anoitecer - luz natural fraca,Esquerda,9,5,4,55.6,4,6,0.46,0.08
+noite,19:10-19:13,Noite - iluminação artificial,Direita,9,8,1,88.9,5,9,0.67,0.26
+noite,19:10-19:13,Noite - iluminação artificial,Esquerda,9,6,3,66.7,2,8,0.99,0.19

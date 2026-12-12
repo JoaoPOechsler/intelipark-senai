@@ -1,0 +1,8 @@
+ultralytics>=8.3.0
+opencv-python
+streamlit>=1.50
+pandas
+matplotlib
+gdown
+imageio-ffmpeg
+lap
